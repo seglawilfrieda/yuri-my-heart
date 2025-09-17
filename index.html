@@ -1,0 +1,85 @@
+<html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pour Yuri 💌</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Arial', sans-serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      text-align: center;
+      padding: 0 5%; /* marge sur les côtés pour mobile */
+    }
+
+    .credits {
+      position: absolute;
+      bottom: -100%;
+      font-size: 5vw; /* taille adaptative sur mobile */
+      line-height: 2;
+      animation: scroll 60s linear forwards;
+      z-index: 10;
+    }
+
+    @keyframes scroll {
+      0% { bottom: -100%; }
+      100% { bottom: 100%; }
+    }
+
+    /* Styles des cœurs */
+    .heart {
+      position: absolute;
+      border-radius: 5px;
+      transform: rotate(45deg);
+      opacity: 0.8;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -50%; left: 0; }
+    .heart::after { top: 0; left: -50%; }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(45deg); opacity: 0.8; }
+      100% { transform: translateY(-120vh) rotate(45deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="credits">
+    <p>Ma chère Yuri,</p>
+    <p>Depuis le jour où nos chemins se sont croisés, ma vie a changé.</p>
+    <p>Chaque instant passé avec toi est un trésor que je garde précieusement.</p>
+    <p>Ton sourire illumine mes journées les plus sombres, et ton rire est la mélodie qui apaise mon cœur.</p>
+    <p>Je t’aime pour ta douceur, ta force et la manière dont tu rends tout plus beau simplement en étant toi.</p>
+    <p>Je promets d’être là pour toi, de te soutenir et de te chérir chaque jour, sans conditions.</p>
+    <p>Quand je pense à toi, je ressens un bonheur immense et une paix que rien d’autre ne peut offrir.</p>
+    <p>Merci pour ton amour, ta patience et chaque moment partagé.</p>
+    <p>Avec toi, chaque jour est une nouvelle aventure, chaque sourire un miracle, et chaque baiser un souvenir précieux.</p>
+    <p>Je t’aime infiniment, et rien ne pourra jamais changer cela.</p>
+    <p>Pour toujours, ton amour dévoué 💕</p>
+  </div>
+
+  <!-- Génération des cœurs -->
+  <script>
+    const colors = ['#ff6b81', '#ff95a3', '#ffc1cc', '#ff7f50'];
+    for(let i = 0; i < 30; i++){
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      const size = 5 + Math.random() * 10; // taille adaptée mobile
+      heart.style.width = size + 'vw';
+      heart.style.height = size + 'vw';
+      heart.style.backgroundColor = col
